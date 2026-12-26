@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SweetClub-Where You Find Your Perfect Sport</title>
+<meta name="claude:search" content="Situs olahraga bergaya jendela browser retro yang ceria tentang padel, golf, pilates, berkuda, dan bersepeda. Pengunjung memilih olahraga untuk melihat penjelasan, perlengkapan, dan tips pemula.">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--latar:#cfe3a8;--kertas:#fdf4d6;--kartu:#fffbea;--hijau:#8fae4a;--merah:#b4514c;--teks:#4d3b24;--judul:#52701d;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--latar:#202a18;--kertas:#332d1f;--kartu:#40382a;--hijau:#566d2a;--merah:#86403c;--teks:#f6ead0;--judul:#c5e082}}
+:root[data-theme="dark"]{color-scheme:dark;--latar:#202a18;--kertas:#332d1f;--kartu:#40382a;--hijau:#566d2a;--merah:#86403c;--teks:#f6ead0;--judul:#c5e082}
+*{box-sizing:border-box;margin:0}
+body{background:var(--latar);color:var(--teks);font:18px/1.4 'Patrick Hand','Comic Sans MS',cursive;padding:24px 10px}
+.jendela{max-width:800px;margin:auto;background:var(--kertas);border:3px solid var(--teks);border-radius:18px;overflow:hidden}
+.titik{background:radial-gradient(#ffffff55 2px,transparent 3px) 0 0/14px 14px}
+.atas{background-color:var(--hijau);color:#fff;padding:10px 14px;display:flex;justify-content:space-between;font-size:22px}
+.alamat{background:repeating-linear-gradient(90deg,#0002 0 8px,transparent 8px 16px),var(--merah);padding:8px 12px}
+.alamat div{background:var(--kartu);border-radius:10px;padding:4px 12px}
+nav{display:flex;gap:6px;padding:10px 12px 0;border-bottom:2px solid var(--hijau)}
+button{font:inherit;color:inherit;cursor:pointer;border:0}
+button:focus-visible{outline:3px solid var(--merah)}
+nav button{background:var(--kartu);border-radius:10px 10px 0 0;padding:4px 18px;opacity:.65}
+nav button[aria-pressed=true]{opacity:1;box-shadow:0 -3px var(--merah) inset}
+.utama{display:grid;grid-template-columns:1fr 180px;gap:14px;padding:14px}
+.gambar{font-size:90px;text-align:center;background:var(--kartu);border:3px solid var(--merah);border-radius:16px;padding:10px}
+h1{font-size:26px;font-weight:400;background:var(--hijau);color:#fff;display:inline-block;padding:0 10px;margin-bottom:8px}
+.menu{display:flex;flex-direction:column;gap:6px}
+.menu button{background:var(--kartu);border-radius:10px;padding:5px 10px;text-align:left}
+.menu button[aria-pressed=true]{background:var(--hijau);color:#fff}
+.pita{background:var(--hijau);color:#fff;text-align:center;padding:6px;border-block:2px dashed #fff}
+.info{padding:14px}
+.info p{border-bottom:1px solid var(--hijau);padding:8px 0}
+.info b{color:var(--judul);font-weight:400;font-size:21px;display:block}
+.bawah{height:28px;background-color:var(--merah)}
+@media(max-width:900px){.utama{grid-template-columns:1fr}}
+/* Warna-warni */
+body{background:linear-gradient(135deg,#ff9a9e,#fecf6a,#a8e063,#6fd3ee,#b89cff) fixed}
+.atas{background-color:var(--aksen,#c2255c)}
+.alamat{background:linear-gradient(90deg,#e8590c,#d6336c,#7048e8)}
+nav{border-color:var(--aksen,#c2255c)}
+nav button{color:#fff;opacity:.75}
+nav button:nth-child(1){background:#d6336c}
+nav button:nth-child(2){background:#1971c2}
+nav button:nth-child(3){background:#7048e8}
+nav button[aria-pressed=true]{box-shadow:0 -5px #ffd43b inset}
+.menu button{color:#fff;border:3px solid transparent}
+.menu button:nth-child(1){background:#2b7a0b}
+.menu button:nth-child(2){background:#087f8c}
+.menu button:nth-child(3){background:#9c36b5}
+.menu button:nth-child(4){background:#b9480b}
+.menu button:nth-child(5){background:#1864ab}
+.menu button[aria-pressed=true]{background:var(--aksen);border-color:#ffd43b;transform:translateX(-5px)}
+h1,.pita{background:var(--aksen,#c2255c)}
+.gambar{border-color:var(--aksen,#c2255c);background:linear-gradient(135deg,#ffe066,#ffc9de,#a5d8ff)}
+.info p{border:3px solid var(--aksen,#c2255c);border-radius:14px;padding:10px 14px;background:var(--kartu)}
+.info b{color:inherit;text-decoration:underline 4px var(--aksen,#c2255c)}
+.bawah{background-color:transparent;background-image:radial-gradient(#fff8 2px,transparent 3px),linear-gradient(90deg,#d6336c,#e8590c,#2b7a0b,#1864ab,#7048e8);background-size:14px 14px,100% 100%}
+/* Tema marun #6E1221 */
+body{background:linear-gradient(135deg,#6E1221,#b8505f,#f3d5cf) fixed}
+.alamat{background:repeating-linear-gradient(90deg,#fff2 0 8px,transparent 8px 16px),#6E1221}
+nav button:nth-child(n){background:#6E1221}
+.menu button:nth-child(n){background:#8f2b3b}
+.menu button[aria-pressed=true]:nth-child(n){background:#6E1221}
+.gambar{background:linear-gradient(135deg,#fff0e6,#efc3c6)}
+.bawah{background-image:radial-gradient(#fff8 2px,transparent 3px),linear-gradient(#6E1221,#6E1221)}
+/* Sentuhan elegan */
+body{font:16px/1.6 Georgia,'Times New Roman',serif;background:linear-gradient(160deg,#4a0b15,#6E1221 55%,#8f2b3b) fixed}
+.jendela{border:1px solid #c9a24b;box-shadow:0 24px 60px #0007}
+.titik,.alamat{background:#6E1221}
+.atas{font-size:18px;letter-spacing:.06em;border-bottom:1px solid #c9a24b}
+.alamat div{font-style:italic}
+nav button:nth-child(n),.menu button:nth-child(n){border:1px solid #c9a24b}
+.menu button:nth-child(n){background:var(--kartu);color:var(--teks);transform:none}
+.menu button[aria-pressed=true]:nth-child(n){background:#6E1221;color:#fff}
+nav button[aria-pressed=true]{box-shadow:0 -3px #c9a24b inset}
+h1{background:none;color:var(--teks);padding:0;display:block;font-size:30px;letter-spacing:.04em;border-bottom:1px solid #c9a24b}
+.gambar{border:1px solid #c9a24b;outline:4px double #c9a24b;outline-offset:-10px;background:var(--kartu)}
+.pita{background:#6E1221;border-block:1px solid #c9a24b;font-style:italic}
+.info p{border:1px solid #c9a24b;border-radius:6px}
+.info b{text-decoration:none;font-variant:small-caps;letter-spacing:.08em}
+.bawah{height:14px;background:#6E1221;border-top:1px solid #c9a24b}
+/* Palet #fff #FFD1DC #FAE9DB, teks marun */
+:root:root:root{color-scheme:light;--latar:#FAE9DB;--kertas:#fff;--kartu:#FAE9DB;--teks:#6E1221;--hijau:#FFD1DC;--merah:#6E1221}
+body{background:linear-gradient(160deg,#FFD1DC,#FAE9DB) fixed}
+.jendela{box-shadow:0 20px 50px #6E122133}
+.atas.titik,.alamat,.pita,.bawah{background:#FFD1DC;color:#6E1221}
+.alamat div{background:#fff}
+nav button:nth-child(n){background:#FAE9DB;color:#6E1221}
+nav button[aria-pressed=true]:nth-child(n){background:#FFD1DC}
+.menu button[aria-pressed=true]:nth-child(n){background:#FFD1DC;color:#6E1221}
+.gambar,.info p{background:#FAE9DB}
+.tombol{background:#6E1221;color:#fff;border:1px solid #c9a24b;border-radius:30px;padding:8px 24px;margin:18px 12px 0}
+.gambar:empty{display:none}
+#awal h1{font-family:'Allura',cursive;font-size:54px;font-weight:400}
+nav{flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="jendela">
+  <div class="atas titik"><span>https://SweetClub.id</span><span aria-hidden="true">– ▢ ✕</span></div>
+  <div class="alamat"><div id="url"></div></div>
+  <div id="awal" style="text-align:center;padding:48px 24px">
+    <h1>Welcome to SweetClub</h1>
+    <p>Find Your Perfect Sport</p>
+    <button id="masuk" class="tombol">Find It→</button>
+  </div>
+  <div id="situs" hidden>
+  <button id="kembali" class="tombol">← Back</button>
+  <nav id="tab"></nav>
+  <div class="utama">
+    <div>
+      <h1 id="nama"></h1>
+      <p id="tentang"></p>
+      <div class="gambar" id="ikon" aria-hidden="true" style="margin-top:12px"></div>
+    </div>
+    <div class="menu" id="menu"></div>
+  </div>
+  <div class="pita" id="moto"></div>
+  <div class="info" id="info"></div>
+  </div>
+  <div class="bawah titik"></div>
+</div>
+<script>
+const data = [
+ {n:'Padel',i:'🎾',m:'Main Padel, Bukan Drama',t:'Perpaduan tenis dan squash versi santai yang dimainkan 2 vs 2 di lapangan kaca. Karena bola boleh memantul ke dinding, relinya jadi lebih seru, lama, dan cocok buat mabar bareng teman.',
+  a:'Raket padel, bola padel, dan sepatu lapangan.',p:'Servis dilakukan dari bawah. Latih posisi dan kesabaran sebelum pukulan keras.',f:'Melatih kelincahan, koordinasi, dan kerja sama.',c:'Membakar kalori dari kombinasi kardio cepat dan jeda singkat serta menguji daya ledak kaki, stabilitas otot inti (core), ketahanan bahu dan genggaman, serta refleks.'},
+ {n:'Golf',i:'⛳',m:'Chill, Focus, & Hit the Green.',t:'Olahraga santai yang mengutamakan presisi, di mana kamu memukul bola dari titik awal (tee) ke lubang (green) dengan jumlah pukulan sesedikit mungkin. Tetap seru karena setiap lapangan punya tantangan dan pemandangan yang berbeda.',
+  a:'Stik golf, bola, tee, sarung tangan, dan sepatu golf.',p:'Mulai di driving range dan pelajari cara memegang stik yang benar.',f:'Melatih konsentrasi sambil berjalan di ruang terbuka.',c:'Membakar energi aerobik dari jalan kaki dan ayunan berulang serta menguji rotasi otot inti dan pinggul, kelenturan bahu, keseimbangan, dan fokus.'},
+ {n:'Pilates',i:'🧘',m:'Slow Movements, Strong Core.',t:'Latihan low-impact yang melatih kontrol tubuh, kekuatan otot inti (core), postur, dan pernapasan. Bisa dilakukan di matras (mat) atau dengan alat khusus (reformer). Gerakannya pelan, tapi efektif melatih seluruh tubuh.',
+  a:'Matras, Baju olahraga yang lentur, Botol minum dan handuk.',p:'Utamakan gerakan yang benar, bukan cepat. Ikuti kelas pemula.',f:'Membantu kekuatan, postur, dan kelenturan.',c:'Membakar kalori intensitas rendah–sedang untuk pembentukan otot serta menguji kekuatan otot inti dalam (deep core), stabilitas panggul dan punggung bawah, fleksibilitas, serta kontrol postur.'},
+ {n:'Berkuda',i:'🐎',m:'Find Your Rhythm, Ride with Confidence.',t:'Olahraga (equestrian) yang melatih teknik, keseimbangan, dan komunikasi untuk bergerak kompak bareng kuda. Cocok untuk pengalaman olahraga yang unik dan mindful.',
+  a:'Helm berkuda, sepatu bot bertumit, dan celana yang nyaman.',p:'Belajarlah bersama instruktur dan dekati kuda dengan tenang dari samping depan.',f:'Melatih keseimbangan, otot inti, dan rasa percaya diri.',c:'Membakar kalori dari kerja otot penyeimbang mengikuti gerak kuda serta menguji kekuatan paha dalam, pinggul, bokong, otot inti, dan koordinasi tubuh.'},
+ {n:'Bersepeda',i:'🚴',m:'Pedal at Your Own Pace.',t:'Aktivitas fisik (cycling) menggunakan sepeda yang fleksibel karena kecepatannya bebas kamu atur sendiri. Bisa untuk santai, city ride bareng komunitas, hingga menaklukkan jalur outdoor yang menantang.',
+  a:'Sepeda, helm, lampu, dan botol minum.',p:'Atur tinggi sadel, mulai dari jarak pendek, dan patuhi rambu.',f:'Melatih jantung dan kaki dengan benturan yang rendah pada sendi.',c:'Membakar kalori dan lemak aerobik secara konsisten dan ramah sendi serta menguji daya tahan otot kaki (paha dan betis), stamina jantung-paru, serta keseimbangan.'}
+];
+const foto = [
+  'https://i.pinimg.com/1200x/89/af/5e/89af5efbd361fa42cf8449a61c24d324.jpg',
+  'https://i.pinimg.com/736x/5b/47/f8/5b47f8b2b94c1e9ad90fe4cb0f519062.jpg',
+  'https://i.pinimg.com/736x/ec/4e/c7/ec4ec7ea1ac088dbf0d40339c161bd12.jpg',
+  'https://i.pinimg.com/1200x/d7/57/16/d757167b0601eb86ef7a2168183b020b.jpg',
+  'https://i.pinimg.com/736x/07/52/13/075213745233ea2020aac33c968b5e12.jpg'
+];
+// Kalau foto gagal dimuat, kotaknya disembunyikan
+function gambar(i, css){
+  const img = new Image();
+  img.alt = data[i].n;
+  img.referrerPolicy = 'no-referrer';
+  img.style.cssText = css;
+  img.onerror = () => img.remove();
+  img.src = foto[i];
+  return img;
+}
+// [tulisan di navigasi, judul di kotak, data]
+const tabs = [['Manfaat','Kenapa Harus Coba?','f'],['Perlengkapan','Yang Perlu Disiapkan','a'],['Tips pemula','Langkah Pertamamu','p'],['Kalori & Fisik','Apa yang Dilatih?','c']];
+// tulisan di tombol menu olahraga
+const labelMenu = ['Padel','Golf','Pilates','Berkuda','Santai'];
+let s = 0, t = 0;
+const $ = id => document.getElementById(id);
+function isi(el, list, aktif, klik){
+  el.replaceChildren(...list.map((teks, i) => {
+    const b = document.createElement('button');
+    b.textContent = teks; b.setAttribute('aria-pressed', i === aktif);
+    b.onclick = () => { klik(i); tampil(); el.children[i].focus(); };
+    return b;
+  }));
+}
+function tampil(){
+  const d = data[s];
+  document.documentElement.style.setProperty('--aksen', '#6E1221');
+  isi($('menu'), labelMenu, s, i => s = i);
+  isi($('tab'), tabs.map(x => x[0]), t, i => t = i);
+  $('url').textContent = '🔍 SweetClub.id/' + d.n.toLowerCase();
+  $('nama').textContent = d.n;
+  $('tentang').textContent = d.t;
+  $('ikon').replaceChildren(gambar(s, 'display:block;width:100%;height:240px;object-fit:cover;border-radius:10px'));
+  $('moto').textContent = d.m;
+  $('info').innerHTML = `<p><b>${tabs[t][1]}</b>${d[tabs[t][2]]}</p>`;
+}
+// Halaman awal <-> halaman olahraga
+function halaman(masuk){
+  $('awal').hidden = masuk;
+  $('situs').hidden = !masuk;
+  if (masuk) tampil(); else $('url').textContent = '🔍 SweetClub.id/beranda';
+  $(masuk ? 'kembali' : 'masuk').focus();
+}
+$('masuk').onclick = () => halaman(true);
+$('kembali').onclick = () => halaman(false);
+tampil();
+$('url').textContent = '🔍 SweetClub.id/beranda';
+</script>
+</body>
+</html>
